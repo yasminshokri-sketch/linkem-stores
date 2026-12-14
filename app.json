@@ -1,0 +1,113 @@
+{
+  "expo": {
+    "name": "Linkem Stores",
+    "slug": "linkem-stores",
+    "scheme": "linkem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.linkemstores.app",
+      "buildNumber": "1",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true,
+        "CFBundleLocalizations": [
+          "en",
+          "ar"
+        ]
+      },
+      "associatedDomains": [
+        "applinks:www.linkemstores.com"
+      ]
+    },
+    "android": {
+      "package": "com.linkemstores.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/adaptive-icon-mono.png"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single"
+    },
+    "locales": {
+      "ar": "./src/i18n/native-ar.json",
+      "en": "./src/i18n/native-en.json"
+    },
+    "extra": {
+      "supportsRTL": true,
+      "forcesRTL": false,
+      "eas": {
+        "projectId": "f7be8ddf-1060-4f75-bc4a-8af037680e72"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-secure-store",
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "ar"
+            ],
+            "android": [
+              "en",
+              "ar"
+            ]
+          }
+        }
+      ],
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#3093D1",
+          "defaultChannel": "offers"
+        }
+      ],
+      "expo-updates",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "owner": "cammileshokris-team",
+    "updates": {
+      "url": "https://u.expo.dev/f7be8ddf-1060-4f75-bc4a-8af037680e72"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
