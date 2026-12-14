@@ -6,19 +6,13 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal",
-      "env": {
-        "EXPO_PUBLIC_GATEWAY_URL": ""
-      }
+      "distribution": "internal"
     },
     "preview": {
       "distribution": "internal",
       "channel": "preview",
       "android": {
         "buildType": "apk"
-      },
-      "env": {
-        "EXPO_PUBLIC_GATEWAY_URL": ""
       }
     },
     "production": {
@@ -32,9 +26,6 @@
       "extends": "preview",
       "ios": {
         "simulator": true
-      },
-      "env": {
-        "EXPO_PUBLIC_GATEWAY_URL": ""
       }
     }
   },
