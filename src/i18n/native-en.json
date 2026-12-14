@@ -1,1 +1,4 @@
-{"CFBundleDisplayName":"Linkem Stores"}
+{
+  "ios": { "CFBundleDisplayName": "Linkem Stores" },
+  "android": { "app_name": "Linkem Stores" }
+}

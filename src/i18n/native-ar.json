@@ -1,1 +1,4 @@
-{"CFBundleDisplayName":"لينك إم ستورز"}
+{
+  "ios": { "CFBundleDisplayName": "لينك إم ستورز" },
+  "android": { "app_name": "لينك إم ستورز" }
+}
